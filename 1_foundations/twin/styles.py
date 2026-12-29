@@ -1,8 +1,9 @@
 """Styling constants for the digital twin Gradio app."""
 
-GOLD = "#ecad0a"
-BLUE = "#209dd7"
-PURPLE = "#753991"
+# Previous palette: gold #ecad0a, blue #209dd7, purple #753991
+GOLD = "#e08a45"
+BLUE = "#0f766e"
+PURPLE = "#5f9a4e"
 
 EXAMPLES = [
     "Tell me about your background and experience.",
@@ -13,28 +14,28 @@ EXAMPLES = [
 
 CSS = """
 :root {
-  --twin-gold: #ecad0a;
-  --twin-blue: #209dd7;
-  --twin-purple: #753991;
-  --twin-bg: #0d0d10;
-  --twin-surface: #16161b;
-  --twin-surface-2: #1c1c22;
-  --twin-border: #2a2a32;
-  --twin-border-strong: #3a3a44;
-  --twin-text: #ececef;
-  --twin-muted: #8c8c95;
+  --twin-gold: #e08a45;
+  --twin-blue: #0f766e;
+  --twin-purple: #5f9a4e;
+  --twin-bg: #101210;
+  --twin-surface: #171a17;
+  --twin-surface-2: #1e231e;
+  --twin-border: #2c332c;
+  --twin-border-strong: #3d463d;
+  --twin-text: #ecefec;
+  --twin-muted: #8d968d;
 }
 
 /* Light mode: Gradio adds `.dark` to <body> when dark; absence = light.
-   Only the neutral palette flips — gold/blue/purple accents stay identical. */
+   Only the neutral palette flips — copper/teal/moss accents stay identical. */
 body:not(.dark) {
-  --twin-bg: #f4f4f6;
+  --twin-bg: #f3f5f2;
   --twin-surface: #ffffff;
-  --twin-surface-2: #ededf0;
-  --twin-border: #dcdce2;
-  --twin-border-strong: #b8b8c0;
-  --twin-text: #1a1a20;
-  --twin-muted: #6a6a72;
+  --twin-surface-2: #e8eee6;
+  --twin-border: #d5ddd4;
+  --twin-border-strong: #b4c0b2;
+  --twin-text: #1a201a;
+  --twin-muted: #5f6b60;
 }
 
 footer, .built-with, .show-api, .api-docs { display: none !important; }
@@ -273,8 +274,8 @@ button.primary:hover,
 button.submit:hover,
 .submit-button:hover,
 button.lg.primary:hover {
-  background: #ffc320 !important;
-  border-color: #ffc320 !important;
+  background: #f0a15e !important;
+  border-color: #f0a15e !important;
   color: #111111 !important;
 }
 
